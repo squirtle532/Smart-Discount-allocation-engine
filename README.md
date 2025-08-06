@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Smart Discount Allocation Engine
 
 ## Overview
@@ -31,3 +32,7 @@ A JSON output file `sample_output.json` showing:
 
 ```bash
 python main.py
+=======
+# Smart-Discount-allocation-engine
+created a smart discount allocation engine
+>>>>>>> ac0668646dab7dfda03febf03bc6e80e6adb6614
