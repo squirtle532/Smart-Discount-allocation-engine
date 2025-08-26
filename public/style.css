@@ -1,0 +1,191 @@
+/* 1. Global Styles & Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: #333;
+  /* New vibrant purple-to-blue gradient */
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background-attachment: fixed;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+  position: relative; /* Needed for positioning decorative elements */
+  overflow: hidden; /* Prevents shapes from causing scrollbars */
+}
+
+/* 2. Decorative Background Shapes */
+body::before,
+body::after {
+  content: '';
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(120px);
+  z-index: -1; /* Place shapes behind the main content */
+}
+
+/* Top-left shape */
+body::before {
+  width: 400px;
+  height: 400px;
+  background-color: rgba(102, 126, 234, 0.4);
+  top: -100px;
+  left: -150px;
+}
+
+/* Bottom-right shape */
+body::after {
+  width: 350px;
+  height: 350px;
+  background-color: rgba(118, 75, 162, 0.4);
+  bottom: -120px;
+  right: -100px;
+}
+
+
+/* 3. Main Container - Made Wider */
+.container {
+  width: 90%; /* Occupies more screen width */
+  max-width: 1200px; /* Increased max-width */
+  background-color: rgba(255, 255, 255, 0.85);
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+h1, h2 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+/* THIS IS THE MODIFIED SECTION */
+h1 {
+  color: #3f3c63;
+  font-family: 'Century Gothic', 'Trebuchet MS', sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+}
+
+h2 {
+  color: #4a477a;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+hr {
+  border: 0;
+  height: 1px;
+  background: #e0e0e0;
+  margin: 30px 0;
+}
+
+/* 4. Form Styling */
+.form-group {
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #555;
+}
+
+input[type="number"], input[type="text"] {
+  width: 100%;
+  padding: 12px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input[type="number"]:focus, input[type="text"]:focus {
+  outline: none;
+  border-color: #764ba2;
+  box-shadow: 0 0 0 3px rgba(118, 75, 162, 0.2);
+}
+
+.agent-fieldset {
+  border: 1px solid #dbe2e8;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  background-color: rgba(248, 249, 250, 0.7);
+  display: grid; 
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+}
+
+/* 5. Button Styling - More Vibrant */
+button {
+  padding: 12px 18px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+#add-agent-btn {
+  background-color: #e9ecef;
+  color: #495057;
+}
+
+#add-agent-btn:hover {
+  background-color: #ced4da;
+  transform: translateY(-2px);
+}
+
+.submit-btn {
+  display: block;
+  width: 100%;
+  padding: 15px;
+  font-size: 1.1rem;
+  color: white;
+  /* New vibrant button gradient */
+  background: linear-gradient(135deg, #8e44ad, #9b59b6);
+  box-shadow: 0 4px 15px rgba(155, 89, 182, 0.4);
+}
+
+.submit-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(155, 89, 182, 0.5);
+}
+
+/* 6. Results Section Styling */
+#results-section {
+  margin-top: 40px;
+}
+
+#results-container table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+#results-container th, #results-container td {
+  border: 1px solid #ddd;
+  padding: 14px;
+  text-align: left;
+}
+
+#results-container th {
+  background-color: #e8e2f9;
+  color: #3f3c63;
+  font-weight: 600;
+}
+
+#results-container tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
