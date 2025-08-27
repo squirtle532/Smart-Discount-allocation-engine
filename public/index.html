@@ -1,16 +1,28 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0"> <title>Smart Discount Allocator</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Discount Allocator</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <main class="container">
+        
+        <div style="text-align: right; margin-bottom: 20px;">
+            <a href="/agents.html" style="font-weight: 600; color: #4a477a; text-decoration: none;">Manage Agents →</a>
+        </div>
+        
         <h1>Smart Discount Allocation Engine</h1>
         
-        <form id="allocation-form"> <div class="form-group">
-                <label for="site-kitty">Total Site Kitty ($)</label> <input type="number" id="site-kitty" placeholder="e.g., 10000" required> </div>
+        <form id="allocation-form">
+            
+            <div class="form-group">
+                <label for="site-kitty">Total Site Kitty ($)</label>
+                <input type="number" id="site-kitty" placeholder="e.g., 10000" required>
+            </div>
 
             <h2>Sales Agents</h2>
             <div id="agents-container">
@@ -20,7 +32,9 @@
 
             <hr>
             
-            <button type="submit" class="submit-btn">Calculate Allocations</button> </form>
+            <button type="submit" class="submit-btn">Calculate Allocations</button>
+            
+        </form>
 
         <section id="results-section">
             <h2>Allocation Results</h2>
@@ -30,6 +44,6 @@
 
     </main>
 
-    <script src="script.js"></script>
+    <script src="main.js"></script>
 </body>
 </html>

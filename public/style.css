@@ -17,7 +17,8 @@ body {
   min-height: 100vh;
   padding: 20px;
   position: relative; /* Needed for positioning decorative elements */
-  overflow: hidden; /* Prevents shapes from causing scrollbars */
+  overflow-x: hidden; /* Prevents shapes from causing scrollbars */
+  overflow-y: auto;
 }
 
 /* 2. Decorative Background Shapes */
@@ -188,4 +189,54 @@ button {
 
 #results-container tr:nth-child(even) {
   background-color: #f9f9f9;
+}
+/* 7. Print Styles */
+@media print {
+    /* Hide elements that are not needed for the printout */
+    body {
+        background: none; /* Use a plain white background for printing */
+        color: black;
+        padding: 0;
+    }
+
+    .container {
+        box-shadow: none;
+        border: none;
+        width: 100%;
+        max-width: 100%;
+        padding: 0;
+    }
+
+    form, #add-agent-btn, hr {
+        display: none; /* Hide the entire form */
+    }
+
+    #results-section h2 {
+        font-size: 1.5rem;
+        color: black;
+    }
+
+    table, th, td {
+        border: 1px solid #666; /* Use simple black borders for clarity */
+    }
+
+    th {
+        background-color: #eee !important;
+    }
+}
+/* 8. Animations */
+.fade-in {
+  /* Apply the animation named 'fadeIn' */
+  animation: fadeIn 0.5s ease-in-out forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }

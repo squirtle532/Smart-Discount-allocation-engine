@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agent Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        <div style="text-align: right; margin-bottom: 20px;">
+            <a href="/">← Back to Allocator</a>
+        </div>
+        
+        <h1>Agent Management</h1>
+        
+        <form id="add-agent-form">
+            <h2>Add New Agent</h2>
+            <fieldset class="agent-fieldset">
+                <div class="form-group">
+                    <label for="id">Agent ID</label>
+                    <input type="text" id="id" placeholder="e.g., A3" required>
+                </div>
+                <div class="form-group">
+                    <label for="performanceScore">Performance Score</label>
+                    <input type="number" id="performanceScore" placeholder="0-100" required>
+                </div>
+                <div class="form-group">
+                    <label for="seniorityMonths">Seniority (Months)</label>
+                    <input type="number" id="seniorityMonths" placeholder="e.g., 18" required>
+                </div>
+                <div class="form-group">
+                    <label for="targetAchievedPercent">Target Achieved (%)</label>
+                    <input type="number" id="targetAchievedPercent" placeholder="e.g., 85" required>
+                </div>
+                <div class="form-group">
+                    <label for="activeClients">Active Clients</label>
+                    <input type="number" id="activeClients" placeholder="e.g., 12" required>
+                </div>
+            </fieldset>
+            <button type="submit" class="submit-btn">Add Agent</button>
+        </form>
+
+        <hr>
+
+        <section id="agent-list-section">
+            <h2>Current Agent Roster</h2>
+            <div id="agent-list-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Agent ID</th>
+                            <th>Performance</th>
+                            <th>Seniority</th>
+                            <th>Target %</th>
+                            <th>Clients</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="agent-table-body">
+                        </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="agents.js"></script>
+</body>
+</html>
